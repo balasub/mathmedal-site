@@ -414,5 +414,9 @@
   </div>
 </footer>
 <script src="dumplings.js" defer></script>
+<script>
+  // A tap on a menu link scrolls within this page, so close the menu or it covers what it scrolled to.
+  document.querySelectorAll(".menu nav a").forEach(a => a.addEventListener("click", () => a.closest("details").open = false));
+</script>
 </body>
 </html>
